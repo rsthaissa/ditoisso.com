@@ -27,8 +27,8 @@ body{margin:0;background:#08090d}
 .rows .n{font-size:13px;opacity:.55}
 .rows h3{margin:0;font-size:32px;line-height:1.05;font-weight:700;letter-spacing:-.03em}
 .rows p{margin:0;font-size:18px;opacity:.75}
-.pn button{font-family:inherit;font-size:13px;font-weight:600;min-height:36px;padding:6px 12px;border:1px solid #3a3e48;background:transparent;color:#eef0f3;cursor:pointer}
-.pn button:hover{background:#eef0f3;color:#08090d}
+.pn button{font-family:inherit;font-size:13px;font-weight:600;min-height:40px;padding:6px 14px;border:0;border-radius:6px;background:#2f4fd6;color:#ffffff;cursor:pointer}
+.pn button:hover{background:#1f3aa8}
 .ip{font-family:inherit;font-size:16px;padding:14px;border:1px solid #b9bcc2;background:#f4f5f7;color:#0b0d12;min-height:52px;flex:1 1 200px;min-width:0}
 .mot{margin:64px 0 0;display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#08090d}
 .h1m{font-size:96px}
@@ -58,33 +58,42 @@ body{margin:0;background:#08090d}
 <p class="hst" style="margin: 28px 0 0; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; opacity: .6">Diagnóstico, 2 semanas → Implantação, 60 dias → Acompanhamento mensal</p>
 <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2IekJmB9F-bDJ-hQpV6mhXVFS4PTmS6z2ht78pMi60ESmMHaURZr4dPlUYsxSn-EFUfeeGfXyK" target="_blank" rel="noopener" class="bt bw" style="margin-top: 32px">Agendar conversa de 30 minutos</a>
 </div>
-<div class="pn" role="group" aria-label="Painel da operação de demonstração" style="flex: 1 1 400px; max-width: 520px; background: rgba(8,9,13,.82); border: 1px solid #2a2d35; padding: 22px">
-<div style="display: flex; justify-content: space-between; gap: 8px; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; opacity: .6; padding-bottom: 12px; border-bottom: 1px solid #2a2d35"><span>Painel da operação · exemplo</span><span>Experimente</span></div>
-<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: #2a2d35; margin-top: 16px">
-<div style="background: #08090d; padding: 12px"><b style="display: block; font-size: 38px; line-height: 1; letter-spacing: -.04em"><span id="pend">3</span></b><span style="font-size: 12px; opacity: .6">esperam por você</span></div>
-<div style="background: #08090d; padding: 12px"><b style="display: block; font-size: 38px; line-height: 1; letter-spacing: -.04em">2</b><span style="font-size: 12px; opacity: .6">entregas paradas</span></div>
-<div style="background: #08090d; padding: 12px"><b style="display: block; font-size: 38px; line-height: 1; letter-spacing: -.04em; color: #7f9dff">2/4</b><span style="font-size: 12px; opacity: .6">rituais da semana</span></div>
+<div style="flex: 1 1 400px; max-width: 520px">
+<p style="margin: 0 0 12px; font-size: 13px; color: #a9adb6">Prévia do painel que a sua empresa recebe. Clique em <b style="color: #eef0f3">Decidi</b>.</p>
+<div class="pn" role="group" aria-label="Painel da operação de demonstração" style="background: #f6f7f9; color: #0b0d12; border-radius: 12px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08)">
+<div style="display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: #e4e6ea; border-bottom: 1px solid #d3d6dc">
+<span aria-hidden="true" style="display: flex; gap: 6px"><i style="width: 10px; height: 10px; border-radius: 50%; background: #c9ccd2; display: block"></i><i style="width: 10px; height: 10px; border-radius: 50%; background: #c9ccd2; display: block"></i><i style="width: 10px; height: 10px; border-radius: 50%; background: #c9ccd2; display: block"></i></span>
+<span style="flex: 1; font-size: 12px; color: #4a4e57; text-align: center">Painel da operação · Clínica Exemplo</span>
+<span style="font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #2f4fd6">Ao vivo</span>
 </div>
-<div style="font-size: 11px; letter-spacing: .1em; text-transform: uppercase; opacity: .55; margin: 20px 0 8px">O que depende de você</div>
+<div style="padding: 20px">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+<div style="background: #ffffff; border: 1px solid #e1e3e8; border-radius: 8px; padding: 12px"><b style="display: block; font-size: 34px; line-height: 1; letter-spacing: -.04em; color: #2f4fd6"><span id="pend">3</span></b><span style="font-size: 12px; color: #4a4e57">esperam por você</span></div>
+<div style="background: #ffffff; border: 1px solid #e1e3e8; border-radius: 8px; padding: 12px"><b style="display: block; font-size: 34px; line-height: 1; letter-spacing: -.04em; color: #c2410c">2</b><span style="font-size: 12px; color: #4a4e57">entregas paradas</span></div>
+<div style="background: #ffffff; border: 1px solid #e1e3e8; border-radius: 8px; padding: 12px"><b style="display: block; font-size: 34px; line-height: 1; letter-spacing: -.04em">2/4</b><span style="font-size: 12px; color: #4a4e57">rituais da semana</span></div>
+</div>
+<div style="font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #4a4e57; margin: 20px 0 8px">O que depende de você</div>
 
-<div data-dec style="display: flex; justify-content: space-between; align-items: center; gap: 12px; border-left: 2px solid #7f9dff; padding: 8px 0 8px 12px; margin-bottom: 8px">
-<div style="font-size: 15px; font-weight: 600">Aprovar a compra do novo equipamento<small style="display: block; font-weight: 400; opacity: .6; font-size: 12px">Pedido por Ana · até 13/01</small></div>
+<div data-dec style="display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #ffffff; border: 1px solid #e1e3e8; border-radius: 8px; padding: 10px 12px; margin-bottom: 8px">
+<div style="font-size: 14px; font-weight: 600">Aprovar a compra do novo equipamento<small style="display: block; font-weight: 400; color: #4a4e57; font-size: 12px; margin-top: 2px">Pedido por Ana · até 13/01</small></div>
 <button type="button" data-ok>Decidi</button>
 </div>
 
-<div data-dec style="display: flex; justify-content: space-between; align-items: center; gap: 12px; border-left: 2px solid #7f9dff; padding: 8px 0 8px 12px; margin-bottom: 8px">
-<div style="font-size: 15px; font-weight: 600">Definir a regra de remarcação de consultas<small style="display: block; font-weight: 400; opacity: .6; font-size: 12px">Pedido por Diana · até 14/01</small></div>
+<div data-dec style="display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #ffffff; border: 1px solid #e1e3e8; border-radius: 8px; padding: 10px 12px; margin-bottom: 8px">
+<div style="font-size: 14px; font-weight: 600">Definir a regra de remarcação de consultas<small style="display: block; font-weight: 400; color: #4a4e57; font-size: 12px; margin-top: 2px">Pedido por Diana · até 14/01</small></div>
 <button type="button" data-ok>Decidi</button>
 </div>
 
-<div data-dec style="display: flex; justify-content: space-between; align-items: center; gap: 12px; border-left: 2px solid #7f9dff; padding: 8px 0 8px 12px; margin-bottom: 8px">
-<div style="font-size: 15px; font-weight: 600">Escolher o fornecedor de limpeza<small style="display: block; font-weight: 400; opacity: .6; font-size: 12px">Pedido por Ana · até 15/01</small></div>
+<div data-dec style="display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #ffffff; border: 1px solid #e1e3e8; border-radius: 8px; padding: 10px 12px; margin-bottom: 8px">
+<div style="font-size: 14px; font-weight: 600">Escolher o fornecedor de limpeza<small style="display: block; font-weight: 400; color: #4a4e57; font-size: 12px; margin-top: 2px">Pedido por Ana · até 15/01</small></div>
 <button type="button" data-ok>Decidi</button>
 </div>
 
-<p id="vazio" hidden style="margin: 6px 0 8px; font-size: 15px; color: #9db2ff">Nada esperando por você. A equipe segue sozinha.</p>
-<div style="font-size: 11px; letter-spacing: .1em; text-transform: uppercase; opacity: .55; margin: 18px 0 8px">Entregas</div>
-<div style="display: grid; grid-template-columns: 1fr auto; gap: 8px 12px; font-size: 14px"><span>Agendamento online no site</span><span style="color: #7f9dff">Em andamento</span><span>Roteiro de boas-vindas do paciente</span><span style="color: #ff8a7a">Parado</span><span>Relatório mensal de atendimentos</span><span style="opacity: .5">Entregue</span></div>
+<p id="vazio" hidden style="margin: 6px 0 8px; padding: 12px; border-radius: 8px; background: #e6ecff; font-size: 14px; font-weight: 600; color: #1f3aa8">Nada esperando por você. A equipe segue sozinha.</p>
+<div style="font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #4a4e57; margin: 18px 0 8px">Entregas</div>
+<div style="display: grid; grid-template-columns: 1fr auto; gap: 8px 12px; align-items: center; font-size: 14px"><span>Agendamento online no site</span><span style="font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 99px; background: #e6ecff; color: #1f3aa8">Em andamento</span><span>Roteiro de boas-vindas do paciente</span><span style="font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 99px; background: #fde8dc; color: #9a3412">Parado</span><span>Relatório mensal de atendimentos</span><span style="font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 99px; background: #e4e6ea; color: #4a4e57">Entregue</span></div>
+</div>
+</div>
 </div>
 </div>
 </section>
